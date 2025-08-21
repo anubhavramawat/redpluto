@@ -101,7 +101,7 @@ export default function StudentForm({ onSubmit, editingStudent }) {
       </div>
       <button
         type="submit"
-        className="bg-blue-500 text-white px-4 py-2 rounded mt-3 hover:bg-blue-600"
+        className="bg-blue-500 text-white px-4 py-2 rounded mt-3 hover:bg-blue-600 cursor-pointer"
       >
         {editingStudent ? "Update Student" : "Add Student"}
       </button>

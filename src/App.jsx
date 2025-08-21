@@ -99,7 +99,7 @@ export default function App() {
         <select
           value={filterDivision}
           onChange={(e) => setFilterDivision(e.target.value)}
-          className="border p-2 rounded"
+          className="border p-2 rounded cursor-pointer"
         >
           <option value="">All Divisions</option>
           <option value="First">First</option>
